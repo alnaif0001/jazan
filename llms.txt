@@ -56,3 +56,4 @@
 - [الجولة](https://jazan.naifalduraywish.com/tour.html): مجسم الأرض من فوق
 - [رحلتك](https://jazan.naifalduraywish.com/trip.html): خطة على مقاسك
 - [عن الدليل](https://jazan.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
+- [سياسة الموقع](https://jazan.naifalduraywish.com/policy.html): موقع شخصي مستقل، والخصوصية، وطلب التصحيح أو الحذف
