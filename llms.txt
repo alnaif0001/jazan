@@ -1,0 +1,58 @@
+# أشياء لا تعرفها عن جازان
+
+> دليل مستقل عن جازان في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان، ومعها تنبيهات السفر بتاريخها.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-31
+- بيانات الأماكن بصيغة JSON: https://jazan.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [عبّارة فرسان](https://jazan.naifalduraywish.com/farasan-ferry.html): الريح تغيّر الجدول، والتذكرة هي المرجع.
+- [كيف توصل جازان](https://jazan.naifalduraywish.com/getting-there.html): سهل طويل، والجبل وراه، والبحر قدامه.
+- [جازان في يوم أو يومين](https://jazan.naifalduraywish.com/itinerary.html): جهة وحدة لكل يوم، والبحر ما يستعجلونه.
+- [جازان](https://jazan.naifalduraywish.com/hours-prices.html): الذي ما لقينا له ساعة كتبنا أنه بلا ساعة.
+- [أفضل وقت لزيارة جازان وفرسان](https://jazan.naifalduraywish.com/best-time.html): هنا الشتاء هو الموسم.
+- [المغش وأكلات جازان](https://jazan.naifalduraywish.com/traditional-food.html): القدر يجي على السفرة وهو يغلي.
+- [مطاعم سمك في جازان](https://jazan.naifalduraywish.com/fish-restaurants.html): القارب يرجع قبل الفجر، والسمكة على غداك.
+- [فطور وكافيهات جازان](https://jazan.naifalduraywish.com/breakfast-cafes.html): الفطور قبل الشمس، والقهوة بعد ما يبرد البحر.
+- [الفل الجازاني](https://jazan.naifalduraywish.com/jazan-full.html): يُقطف مع الصبح ويفتح وأنت لابسه.
+- [البن الخولاني في جازان](https://jazan.naifalduraywish.com/khawlani-coffee.html): حبة حمراء تُلف لفًا، ما تُنشد.
+- [أسواق جازان الشعبية](https://jazan.naifalduraywish.com/weekly-markets.html): تعال بدري، ومعك نقد، وذق قبل ما تشتري.
+- [ليش سميت جازان بهذا الاسم؟](https://jazan.naifalduraywish.com/why-jazan.html): الوادي أول، ثم المدينة، ثم المنطقة.
+
+## معالم
+- [جزر فرسان](https://jazan.naifalduraywish.com/farasan.html): أرضها مرجان قديم طلع من البحر، وبيوتها منه.
+- [مهرجان الحريد في فرسان](https://jazan.naifalduraywish.com/hareed.html): أهل فرسان يعرفون الموعد بأنوفهم.
+- [بيت الرفاعي وقرية القصار في فرسان](https://jazan.naifalduraywish.com/farasan-pearl-houses.html): بيوت طلعت حجارتها من البحر ونقوشها من الهند.
+- [غابة القندل وغزلان فرسان](https://jazan.naifalduraywish.com/mangroves-gazelles.html): شجر واقف في البحر، وغزال ما يحتاج نهر.
+- [جبال فيفا](https://jazan.naifalduraywish.com/fayfa.html): جبل تنادي فيه البيت باسمه.
+- [وادي لجب وجبال القهر](https://jazan.naifalduraywish.com/wadi-lajab.html): شق في الجبل، والماء هو الذي حفره.
+- [قلعة الدوسرية في جازان](https://jazan.naifalduraywish.com/dosariyah-castle.html): حصن يراقب البحر، وتحته أرض تتحرك.
+- [كورنيش جازان وجزيرة المرجان](https://jazan.naifalduraywish.com/corniche.html): البحر هنا غربك، يعني الغروب قدامك.
+- [القرية التراثية بجازان](https://jazan.naifalduraywish.com/heritage-village.html): المنطقة كلها في ثلاثة بيوت.
+- [صبيا](https://jazan.naifalduraywish.com/sabya.html): يوم واحد في الأسبوع وكل المحافظة فيه.
+- [أبو عريش](https://jazan.naifalduraywish.com/abu-arish.html): 18 قبة في سطح واحد، و287 نوع طير عند بحيرة.
+
+## فصول الدليل
+- [الرئيسية](https://jazan.naifalduraywish.com/): البداية والخريطة والمواسم
+- [أسئلة عن جازان](https://jazan.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم جازان](https://jazan.naifalduraywish.com/landmarks.html): 32 معلمًا وحال كل واحد
+- [قبل ما تجي](https://jazan.naifalduraywish.com/before.html): تنبيه السفر الحالي وتاريخه
+- [وين تاكل وتتقهوى](https://jazan.naifalduraywish.com/eat.html): 56 مكانًا للأكل والقهوة
+- [السفرة](https://jazan.naifalduraywish.com/food.html): 18 صنفًا ومتى تؤكل
+- [الأرض والأثر](https://jazan.naifalduraywish.com/history.html): الملح والبراكين والنقوش
+- [من البحر إلى العرعر](https://jazan.naifalduraywish.com/nature.html): الغزال والقندل والفل
+- [الجديد والفعاليات](https://jazan.naifalduraywish.com/new.html): كل خبر بتاريخه
+- [جازان بالأرقام](https://jazan.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [الصنعة والعادات](https://jazan.naifalduraywish.com/people.html): الفل والعشة والعزاوي
+- [وش تاخذ معك](https://jazan.naifalduraywish.com/products.html): 20 منتجًا ووين تلقاها
+- [المسارات](https://jazan.naifalduraywish.com/routes.html): خمس جولات، واحدة منها مؤجلة
+- [أشياء لا تعرفها](https://jazan.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [المجتمع](https://jazan.naifalduraywish.com/society.html): اللؤلؤ والبن والشعر
+- [الحكاية](https://jazan.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الجولة](https://jazan.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://jazan.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://jazan.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور

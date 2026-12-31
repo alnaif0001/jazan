@@ -1,0 +1,789 @@
+{
+ "city": "جازان",
+ "updated": "2026-12-31",
+ "source": "https://jazan.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "dosariyah",
+   "name": "قلعة الدوسرية",
+   "area": "وسط مدينة جازان، فوق الجبل المطل على الميناء",
+   "about": "حصن صار مدرسة ثم حامية",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D8%B3%D8%B1%D9%8A%D8%A9%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/dosariyah-castle.html"
+  },
+  {
+   "id": "salt-dome",
+   "name": "جبل الملح تحت جازان القديمة",
+   "area": "وسط جازان: الشامية والجبل وما حول القلعة",
+   "about": "نصف المدينة واقف على ملح",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/dosariyah-castle.html"
+  },
+  {
+   "id": "rifai",
+   "name": "بيت الرفاعي",
+   "area": "بلدة فرسان",
+   "about": "تاجر لؤلؤ جاب مهندسيه من الهند",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%B1%D9%81%D8%A7%D8%B9%D9%8A%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/farasan-pearl-houses.html"
+  },
+  {
+   "id": "najdi-mosque",
+   "name": "مسجد النجدي",
+   "area": "حي الصُّلب، وسط بلدة فرسان",
+   "about": "نجدي ومعمار يمني ونقوش من الهند",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%AC%D8%AF%D9%8A%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/farasan-pearl-houses.html"
+  },
+  {
+   "id": "qassar",
+   "name": "قرية القصار",
+   "area": "جنوب شرق بلدة فرسان بنحو 5 كم",
+   "about": "بلدة كاملة كانت تُفتح في الصيف بس",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/farasan-pearl-houses.html"
+  },
+  {
+   "id": "ottoman-fort",
+   "name": "القلعة العثمانية في فرسان",
+   "area": "مرتفع على طرف بلدة فرسان، نحو 1.3 كم منها",
+   "about": "بيت أبيض على ظهر شعاب مرجانية",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/farasan-pearl-houses.html",
+   "note": "في فبراير 2021 كانت مسورة بشبك وتُشاهد من الخارج، ودليل سفر في أبريل 2026 كتب أن دخولها مفتوح. لم نجد صفحة رسمية تحسمها."
+  },
+  {
+   "id": "qandal",
+   "name": "غابة القندل",
+   "area": "خور القندل، على نحو 16 كم من ميناء فرسان",
+   "about": "تدخلها من شق ضيق في الصخر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%BA%D8%A7%D8%A8%D8%A9%20%D8%A7%D9%84%D9%82%D9%86%D8%AF%D9%84%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/mangroves-gazelles.html"
+  },
+  {
+   "id": "hasis",
+   "name": "شاطئ الحصيص",
+   "area": "جزيرة فرسان",
+   "about": "يوم في السنة يصير فيه البحر بنفسجي",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B7%D8%A6%20%D8%A7%D9%84%D8%AD%D8%B5%D9%8A%D8%B5%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/hareed.html"
+  },
+  {
+   "id": "murjan",
+   "name": "جزيرة المرجان",
+   "area": "الشاطئ الجنوبي لمدينة جازان",
+   "about": "63 ألف متر داخل البحر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/corniche.html",
+   "note": "كانت أجزاء منها تحت إعادة التأهيل في يناير 2026."
+  },
+  {
+   "id": "waterfront",
+   "name": "الواجهة البحرية",
+   "area": "كورنيش مدينة جازان",
+   "about": "2.1 كم بين البحر والمقاهي",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/corniche.html"
+  },
+  {
+   "id": "jarmal",
+   "name": "بيت الجرمل",
+   "area": "جزيرة قماح، جنوب غرب فرسان",
+   "about": "مستودع فحم ألماني في جزيرة صغيرة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%AC%D8%B1%D9%85%D9%84%20%D9%82%D9%85%D8%A7%D8%AD%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/farasan-pearl-houses.html"
+  },
+  {
+   "id": "wadi-matar",
+   "name": "وادي مطر",
+   "area": "جنوب جزيرة فرسان",
+   "about": "كتابة من قبل الميلاد بقرون",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/landmarks.html",
+   "note": "خطة إدارة المحمية تذكره موقعًا أثريًا مسورًا، ولم نجد خبرًا عن فتحه للزوار."
+  },
+  {
+   "id": "shell-mounds",
+   "name": "تلال الأصداف في خليج جنابة",
+   "area": "خليج جنابة وخلجان فرسان الضحلة",
+   "about": "بقايا عشا عمره 7 آلاف سنة",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/farasan.html"
+  },
+  {
+   "id": "heritage-village",
+   "name": "القرية التراثية",
+   "area": "الكورنيش الجنوبي، مدينة جازان",
+   "about": "ثلاثة بيوت تختصر المنطقة كلها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/heritage-village.html",
+   "note": "ذكرتها صحيفة سبق في سبتمبر 2026 كموقع قائم يعرض البيوت والحرف، بلا ساعات عمل. الدكاكين والعروض تكثر أيام المهرجان."
+  },
+  {
+   "id": "gazelles",
+   "name": "محمية الغزلان في فرسان",
+   "area": "جزيرة فرسان الكبرى",
+   "about": "أكبر جماعة من الغزال العربي في بيئتها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%AC%D8%B2%D8%B1%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/mangroves-gazelles.html"
+  },
+  {
+   "id": "sajid",
+   "name": "السقيد والجسر",
+   "area": "جزيرة السقيد، يربطها جسر بفرسان الكبرى",
+   "about": "جزيرة كانت تُعبر بقارب خشب",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%82%D9%8A%D8%AF%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/farasan.html"
+  },
+  {
+   "id": "fayfa-houses",
+   "name": "بيوت فيفا الدائرية",
+   "area": "جبال فيفا، نحو 120 كم شمال شرق مدينة جازان",
+   "about": "كل بيت له اسم، والناس تُعرف باسم البيت",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/fayfa.html",
+   "note": "الجبل مأهول ومفتوح للزيارة، والبيوت أملاك أهلها. ذكرت سبق في 22 يوليو 2026 أن الطريق عبر العيدابي معبّد ويأخذ نحو ساعتين من جازان بمنعطفات كثيرة."
+  },
+  {
+   "id": "absiyah",
+   "name": "قمة العبسية",
+   "area": "أعلى جبال فيفا",
+   "about": "تشوف منها فيفا كلها تحتك",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/fayfa.html"
+  },
+  {
+   "id": "nafia",
+   "name": "سوق النفيعة",
+   "area": "النفيعة، جبال فيفا",
+   "about": "دكاكين فوق الجبل، وصاحب دكان فيها من نحو 75 سنة",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/fayfa.html",
+   "note": "كانت الدكاكين تبيع في 15 سبتمبر 2026 بعد أعمال التأهيل. الساعات غير معلنة."
+  },
+  {
+   "id": "lajab",
+   "name": "وادي لجب",
+   "area": "محافظة الريث، شرق جبل القهر، نحو 150 كم شمال شرق جازان",
+   "about": "شق في الجبل طوله 11 كم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D9%84%D8%AC%D8%A8",
+   "page": "https://jazan.naifalduraywish.com/wadi-lajab.html",
+   "note": "كان يستقبل الزوار في 29 يونيو 2026، وذكرت الوطن فيه جلسات ودورات مياه ومواقع تخييم.",
+   "geo": [
+    17.6034,
+    42.9332
+   ]
+  },
+  {
+   "id": "qahr",
+   "name": "جبال القهر",
+   "area": "محافظة الريث، نحو 130 كم شمال شرق جازان",
+   "about": "اسمها من وعورتها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D8%A7%D9%84%20%D8%A7%D9%84%D9%82%D9%87%D8%B1%20%D8%A7%D9%84%D8%B1%D9%8A%D8%AB",
+   "page": "https://jazan.naifalduraywish.com/wadi-lajab.html",
+   "note": "وصلها فريق الوطن ونشر عنها في 23 ديسمبر 2026. حال الطرق إلى القمم لم نجد لها وصفًا رسميًا حديثًا."
+  },
+  {
+   "id": "razan",
+   "name": "وادي رزان",
+   "area": "محافظة هروب، نحو 90 كم شمال شرق جازان و40 كم من صبيا",
+   "about": "ماء دافئ يجري تحت شجر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B1%D8%B2%D8%A7%D9%86%20%D9%87%D8%B1%D9%88%D8%A8",
+   "page": "https://jazan.naifalduraywish.com/wadi-lajab.html",
+   "note": "آخر وصف وجدناه لاستقباله الزوار من 31 ديسمبر 2022، وحاله اليوم غير مؤكدة."
+  },
+  {
+   "id": "idrisi",
+   "name": "قصور الأدارسة",
+   "area": "مدينة صبيا، داخل سور متحف صبيا",
+   "about": "بيوت مبنية بحجر البركان الذي تشوفه من صبيا",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/sabya.html",
+   "note": "في مايو 2024 كانت هيئة التراث تعمل على حفظها. لم نجد في 2025 أو 2026 ما يؤكد أن الدخول مفتوح."
+  },
+  {
+   "id": "akwa",
+   "name": "جبلا عكوة",
+   "area": "شمال شرق صبيا، على طريق صبيا العيدابي",
+   "about": "بركانان صغيران واقفان في وسط السهل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%B9%D9%83%D9%88%D8%A9%20%D8%B5%D8%A8%D9%8A%D8%A7",
+   "page": "https://jazan.naifalduraywish.com/sabya.html"
+  },
+  {
+   "id": "tuesday-sabya",
+   "name": "سوق الثلاثاء في صبيا",
+   "area": "مدينة صبيا",
+   "about": "يوم واحد في الأسبوع وكل المحافظة فيه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%B5%D8%A8%D9%8A%D8%A7",
+   "page": "https://jazan.naifalduraywish.com/sabya.html",
+   "note": "قائم كل ثلاثاء، حسب الوطن في 8 يوليو 2026 والمدينة في 22 يوليو 2026. الساعات غير معلنة."
+  },
+  {
+   "id": "turathna",
+   "name": "متحف تراثنا",
+   "area": "محافظة صبيا",
+   "about": "بدأ بجمع العملات وصار 10 آلاف قطعة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%AA%D8%B1%D8%A7%D8%AB%D9%86%D8%A7%20%D8%B5%D8%A8%D9%8A%D8%A7",
+   "page": "https://jazan.naifalduraywish.com/sabya.html",
+   "note": "كان يستقبل الزوار والمدارس في 21 يوليو 2026. الساعات والتذاكر لم نجدها منشورة."
+  },
+  {
+   "id": "aththar",
+   "name": "مدينة عثر",
+   "area": "رأس الطرفة، ساحل صبيا، نحو 40 كم شمال غرب جازان",
+   "about": "مدينة لها دينار باسمها ولم يبق منها جدار",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/sabya.html",
+   "note": "التل محاط بسياج رسمي، ولم نجد ما يفيد أنه مفتوح للزيارة المنظمة."
+  },
+  {
+   "id": "hima",
+   "name": "قلعة الحمى",
+   "area": "نحو 20 كم شرق ضمد",
+   "about": "قلعة تحرس الذرة لا المدينة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AD%D9%85%D9%89%20%D8%B6%D9%85%D8%AF",
+   "page": "https://jazan.naifalduraywish.com/abu-arish.html"
+  },
+  {
+   "id": "jazan-dam",
+   "name": "بحيرة سد وادي جازان",
+   "area": "نحو 16 كم شمال شرق أبو عريش",
+   "about": "287 نوعًا من الطيور عند بحيرة سد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AF%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/abu-arish.html",
+   "note": "ذكرته واس في سبتمبر 2024 وجهة للتنزه العائلي والتصوير. وفي يناير 2025 كان السد نفسه تحت الصيانة. لم نجد خبرًا أحدث عن المتنزه.",
+   "geo": [
+    17.0488,
+    42.9577
+   ]
+  },
+  {
+   "id": "qibab",
+   "name": "جامع القباب",
+   "area": "حي الخالدية، غرب مدينة أبو عريش",
+   "about": "18 قبة على 15 عمودًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A7%D9%85%D8%B9%20%D8%A7%D9%84%D9%82%D8%A8%D8%A7%D8%A8%20%D8%A3%D8%A8%D9%88%20%D8%B9%D8%B1%D9%8A%D8%B4",
+   "page": "https://jazan.naifalduraywish.com/abu-arish.html",
+   "note": "بدأ تطويره ضمن مشروع الأمير محمد بن سلمان لتطوير المساجد التاريخية في أكتوبر 2025 لمدة 12 شهرًا، وأُخلي من محتوياته. لم نجد إعلانًا عن اكتماله."
+  },
+  {
+   "id": "dar-nasr",
+   "name": "قلعة دار النصر",
+   "area": "وسط مدينة أبو عريش",
+   "about": "الواجهة باقية، والشغل عليها بدأ هذا الشهر",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/abu-arish.html",
+   "note": "مسوّرة وتحت التأهيل في 27 ديسمبر 2026، ولم يُعلن موعد الانتهاء."
+  },
+  {
+   "id": "ahad-market",
+   "name": "سوق الأحد في أحد المسارحة",
+   "area": "مدينة أحد المسارحة",
+   "about": "سوق يبدأ مع الفجر من أكثر من 3 قرون",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/landmarks.html",
+   "note": "كان قائمًا كل أحد في 8 ديسمبر 2025."
+  },
+  {
+   "id": "c-fish-market",
+   "name": "سوق السمك المركزي",
+   "area": "مدينة جازان",
+   "about": "يبدأ يومه قبل الفجر مع رجوع القوارب، وفي موسم الصيد يستقبل أكثر من 200 طن في اليوم بحسب تجاره. تختار سمكتك من البسطة ثم تمر على قسم التنظيف والتقطيع وتستلمها جاهزة للطبخ.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D9%85%D9%83%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-cove",
+   "name": "كوف للقهوة المختصة",
+   "area": "حي الشاطئ، طريق الكورنيش الشمالي",
+   "about": "معروف على الكورنيش من 2019 على الأقل، ومكانه هادئ وقائمته قصيرة. زبائنه يمدحون الإسبريسو والقهوة المقطرة، ومعها لاتيه جوز الهند البارد وكيك الليمون.",
+   "map": "https://www.google.com/maps/search/?api=1&query=COVE%20specialty%20coffee%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-happy-times",
+   "name": "هابي تايمز للأسماك",
+   "area": "طريق الملك فهد، القلعة",
+   "about": "مطعم سمك على البحر بجلسات خارجية، وعليه أكثر من 8 آلاف تقييم. أكثر ما يُطلب عنده الروبيان المشوي والهامور المقلي، وابدأ بشوربة الروبيان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Happy%20Times%20Fish%20Restaurant%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 12:30 ظهرًا إلى 12:30 بعد منتصف الليل، والخميس والجمعة إلى 1، حسب صفحة محدّثة في ديسمبر 2026"
+  },
+  {
+   "id": "c-mifa-mahra",
+   "name": "مطعم ميفى مهره للأكلات الشعبية",
+   "area": "شمال مدينة جازان",
+   "about": "اسمه من الميفى، وهو التنور الذي يُطبخ فيه المغش والحنيذ في جازان. يفتح للفطور من 6 الصبح ويكمل إلى ما بعد منتصف الليل، والزوار يمدحون ترحيب العاملين فيه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D9%8A%D9%81%D9%89%20%D9%85%D9%87%D8%B1%D9%87%20%D9%84%D9%84%D8%A3%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 6 صباحًا إلى 1:30 ليلًا، والجمعة من 12 ظهرًا، حسب صفحة محدّثة في ديسمبر 2026"
+  },
+  {
+   "id": "c-bayt-areeka",
+   "name": "مطعم بيت العريكة",
+   "area": "طريق الملك عبدالله",
+   "about": "عريكة ومعصوب وفول بسعر خفيف، وفيه قسم للأفراد وقسم للعوائل. يفتح فترتين، من الفجر إلى الضحى ثم المغرب، فلا تجيه الظهر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%83%D8%A9%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "5:30 إلى 11:30 صباحًا ثم من 6:30 مساءً إلى 12:30 ليلًا، حسب صفحة محدّثة في ديسمبر 2026"
+  },
+  {
+   "id": "c-sabiha",
+   "name": "صبيحة",
+   "area": "شارع الملك خالد",
+   "about": "مطعم فطور لا غير، ويقفل بعد الظهر بشوي. اطلب الكبدة والشكشوكة والفول مع الفلافل، ومن يحب الخضار عنده يخنة الباذنجان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B5%D8%A8%D9%8A%D8%AD%D8%A9%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "5:30 صباحًا إلى 1:30 ظهرًا، والجمعة إلى 10:30، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-falaq",
+   "name": "مطعم فلق",
+   "area": "شارع الإمام أحمد بن حنبل، شمال المدينة",
+   "about": "فطور على مهل في صالة مرتبة، من الطبق العربي الكبير إلى الكرواسون والتوست الفرنسي. أغلى من مطاعم الفول، ويناسب جلسة العائلة يوم الإجازة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%81%D9%84%D9%82%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا 6 صباحًا إلى 5 عصرًا، والجمعة يقفل وقت الصلاة، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-coast-view",
+   "name": "مطعم كوست فيو",
+   "area": "الكورنيش الشمالي",
+   "about": "صالة واسعة على الكورنيش تجمع السمك والمشاوي، فتناسب عائلة ذوقها مختلف. الجو أكثر ما يُمدح فيه، والأطباق اللي تتكرر هي الهامور المقلي والكباب الأرمني.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D9%88%D8%B3%D8%AA%20%D9%81%D9%8A%D9%88%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 11:30 صباحًا إلى 1 ليلًا، والجمعة من 12:30 ظهرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-mashrabiya",
+   "name": "قهوة المشربية",
+   "area": "شارع الأمير سلطان",
+   "about": "يفتح من 6 الصبح ويسهر إلى 3 الفجر، فيمشي معك قبل الشاطئ وبعده. ومع القهوة عنده أكل يشبع مثل المسخن والمحمرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%87%D9%88%D8%A9%20%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%20%D8%B3%D9%84%D8%B7%D8%A7%D9%86%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 6 صباحًا إلى 3 ليلًا، والجمعة من 1 ظهرًا، حسب صفحة مراجعات محدّثة في 2026"
+  },
+  {
+   "id": "c-black-dose",
+   "name": "محمصة ومقهى بلاك دوز",
+   "area": "شارع الأمير سلطان، حي المطار",
+   "about": "محمصة تحمص حبوبها وتقدمها في المكان نفسه، والباب مفتوح 24 ساعة. مناسبة لمن وصل جازان متأخرًا أو طالع للجبل قبل الفجر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D8%B5%D8%A9%20%D9%88%D9%85%D9%82%D9%87%D9%89%20%D8%A8%D9%84%D8%A7%D9%83%20%D8%AF%D9%88%D8%B2%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "24 ساعة حسب صفحة مراجعات محدّثة في 2026"
+  },
+  {
+   "id": "c-juice-paradise",
+   "name": "جنة العصيرات",
+   "area": "وسط مدينة جازان",
+   "about": "محل عصائر يشتغل 24 ساعة، وأكثر الناس تأخذ منه وتمشي. اطلب خلطة المحل التي تحمل اسمه، «عصير جنة العصيرات».",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B5%D9%8A%D8%B1%D8%A7%D8%AA%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "24 ساعة حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-hatab-albahar",
+   "name": "حطب البحر",
+   "area": "شارع الأمير سلطان",
+   "about": "من أعلى مطاعم جازان تقييمًا عند زوارها، 4.8 من 5 في قوقل. نكهته تميل للحار عند بعض زواره، فنبّههم إذا معك أطفال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%B7%D8%A8%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 1 ظهرًا إلى 1 ليلًا، والخميس والجمعة إلى 2، حسب صفحة مراجعات محدّثة في 2026"
+  },
+  {
+   "id": "c-jumberico",
+   "name": "جمبريكو",
+   "area": "مدينة جازان، قريب من الكورنيش",
+   "about": "يفتح من 7 الصبح، وهذا بدري على مطعم سمك. ابدأ بشوربة البحر ثم الروبيان المشوي أو المندي، والفاتورة بين 38 و94 ريالًا للشخص.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AC%D9%85%D8%A8%D8%B1%D9%8A%D9%83%D9%88%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 7 صباحًا إلى 11:30 ليلًا، والجمعة يتوقف من 11 إلى 1 ظهرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-hamora-land",
+   "name": "مطعم هامورا لاند",
+   "area": "مدينة جازان، شمال",
+   "about": "للعشاء المتأخر، لأنه يشتغل إلى 3 الفجر كل يوم. النظافة والطبخ عليها مدح كثير، بس السعر أعلى من غيره وقد يوصل 200 ريال للشخص.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%87%D8%A7%D9%85%D9%88%D8%B1%D8%A7%20%D9%84%D8%A7%D9%86%D8%AF%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 12 ظهرًا إلى 3 ليلًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-fresh-samak",
+   "name": "مطاعم فريش سمك",
+   "area": "شارع الأمير ناصر بن عبدالعزيز",
+   "about": "بعيد عن زحمة الكورنيش وسعره يبدأ من 40 ريالًا للشخص. خذ السمك المشوي، لأن في زوار اشتكوا أن المقلي ينشف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%81%D8%B1%D9%8A%D8%B4%20%D8%B3%D9%85%D9%83%20%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 8 صباحًا إلى 2 ليلًا، حسب صفحة محدّثة في أكتوبر 2026"
+  },
+  {
+   "id": "c-jaazn",
+   "name": "جَازن إسبريسو بار",
+   "area": "شارع أبو عبيدة بن الجراح",
+   "about": "مقهى صغير وجديد، بابه مفتوح 24 ساعة. زواره يمدحون الباريستا وهدوء المكان، فاترك له اختيار الحبوب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A7%D8%B2%D9%86%20%D8%A7%D8%B3%D8%A8%D8%B1%D9%8A%D8%B3%D9%88%20%D8%A8%D8%A7%D8%B1%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "24 ساعة، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-elva-bakery",
+   "name": "إلفا بيكري الكورنيش",
+   "area": "شارع الإمام أحمد بن حنبل، الكورنيش الشمالي",
+   "about": "مخبز جديد يفتح 6:30 الصبح قريب من البحر. تقييمه عالي لكن عدد الآراء لسا قليل، فخذ قطعة وجرّب قبل ما تملأ العلبة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A5%D9%84%D9%81%D8%A7%20%D8%A8%D9%8A%D9%83%D8%B1%D9%8A%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 6:30 صباحًا إلى 12 ليلًا، والخميس إلى 1، حسب صفحة محدّثة في أكتوبر 2026"
+  },
+  {
+   "id": "c-albahaa-roastery",
+   "name": "محمصة البهاء",
+   "area": "شارع الإمام أحمد بن حنبل، الكورنيش الشمالي",
+   "about": "الخامس بين مقاهي جازان في تقييم الزوار، ويسهر إلى 4 الفجر. تشرب قهوتك هناك وتاخذ كيس بن محمص معك، وله فرع ثانٍ للسيارات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D8%B5%D8%A9%20%D8%A7%D9%84%D8%A8%D9%87%D8%A7%D8%A1%20%D9%81%D8%B1%D8%B9%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 6:30 صباحًا إلى 4 فجرًا، والجمعة من 1 ظهرًا، حسب صفحة محدّثة في أكتوبر 2026"
+  },
+  {
+   "id": "c-cali",
+   "name": "كالي قهوة مختصة",
+   "area": "شارع الأمير طلال، حي الروضة",
+   "about": "عليه أكثر من 1,300 رأي ودرجته في قوقل 4.6. أكثر ما يُذكر عنده الكورتادو والقهوة الباردة، وهي اللي تنفع في رطوبة جازان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=CALI%20Specialty%20Coffee%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 7 صباحًا إلى 4 فجرًا، والجمعة من 1 ظهرًا والسبت من 4 عصرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-happy-hospitality",
+   "name": "هابي للضيافة الشرقية (Happy Hospitality)",
+   "area": "طريق الكورنيش",
+   "about": "الخامس بين مطاعم جازان في تقييم الزوار، وعليه قريب من 5,900 رأي. مشاوي مشكلة وسلطات تكفي العائلة، بس الفاتورة ثقيلة وكثير دفعوا فوق 200 ريال للشخص.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Happy%20Hospitality%20Oriental%20Food%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 1 ظهرًا إلى 12:30 ليلًا، والخميس والجمعة إلى 1:30، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-juice-time",
+   "name": "عصير تايم",
+   "area": "طريق الكورنيش",
+   "about": "محل عصير على الكورنيش تاخذ منه وتكمل مشيك على البحر. عصيرات فواكه وسموذي وآيسكريم، ويسهر إلى 3.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D8%B5%D9%8A%D8%B1%20%D8%AA%D8%A7%D9%8A%D9%85%20%D9%81%D8%B1%D8%B9%20%D8%AC%D9%8A%D8%B2%D8%A7%D9%86%20%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 8 صباحًا إلى 3 ليلًا، والجمعة والسبت من 4 عصرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "f-farasan-fish-market",
+   "name": "سوق فرسان للأسماك",
+   "area": "الشارع الرئيسي، مدينة فرسان",
+   "about": "الصيادون يبيعون صيدهم للزبون مباشرة، والصباح أزحم وقت فيه. نصف أهل الجزر تقريبًا رزقهم من البحر، فالسوق هنا حياة يومية قبل ما يكون سياحة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D9%85%D9%83%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "f-farasan-hotel",
+   "name": "مطعم فندق فرسان",
+   "area": "مدينة فرسان",
+   "about": "مطعم الفندق يطبخ لك حسب طلبك، وواحد من نزلائه يقول إن طبخة السمك عنده ما تنسى. نزيل ثانٍ قال إنه بسيط جدًا، فاطلب السمك واترك البوفيه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%86%D8%AF%D9%82%20%D9%81%D8%B1%D8%B3%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "لم نجد وقتًا معلنًا، وآخر المراجعات التي قرأناها من ديسمبر 2020. اتصل بالفندق قبل ما تروح"
+  },
+  {
+   "id": "c-banat-alwatan",
+   "name": "مطعم مكانة بنات الوطن للأكلات الشعبية",
+   "area": "أبو عريش",
+   "about": "مطعم أكل شعبي في أبو عريش اسمه باسم بناته، ويفتح من الصبح إلى منتصف الليل. زواره يمدحون نظافة الأكل وأمانة التعامل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D9%83%D8%A7%D9%86%D8%A9%20%D8%A8%D9%86%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%20%D9%84%D9%84%D8%A7%D9%83%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D9%87%20%D8%A3%D8%A8%D9%88%20%D8%B9%D8%B1%D9%8A%D8%B4",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 7 صباحًا إلى 12 ليلًا، حسب صفحة مراجعات محدّثة في 2026"
+  },
+  {
+   "id": "c-aljammar",
+   "name": "الجمار",
+   "area": "شارع الأمير محمد بن ناصر، أبو عريش",
+   "about": "دجاج على الفحم مع رز مشكل، وهذا طلب أهل أبو عريش عنده. بسعر خفيف ويوصّل، والموقف قدامه يضيق وقت الزحمة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B1%20%D8%A3%D8%A8%D9%88%20%D8%B9%D8%B1%D9%8A%D8%B4",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 11 صباحًا إلى 12 ليلًا، والجمعة من 1 ظهرًا، حسب صفحة محدّثة في سبتمبر 2026"
+  },
+  {
+   "id": "c-tawat-samak",
+   "name": "مطعم طاوة سمك",
+   "area": "طريق الملك عبدالله، أبو عريش",
+   "about": "سمك الطاوة في أبو عريش بدون ما تنزل للبحر. عدد آرائه لسا قليل لكنها عالية، ويرد على زبائنه، ويفتح من 6 الصبح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B7%D8%A7%D9%88%D8%A9%20%D8%B3%D9%85%D9%83%20%D8%A3%D8%A8%D9%88%20%D8%B9%D8%B1%D9%8A%D8%B4",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 6 صباحًا إلى 1 ليلًا، والجمعة يتوقف من 10 إلى 1 ظهرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-maghash-sabya",
+   "name": "مغش",
+   "area": "طريق الملك فهد، صبيا",
+   "about": "سمّى نفسه باسم القدر الحجري اللي ينطبخ فيه لحم جازان بالخضار. محل غداء وعشاء، والآراء فيه مختلفة، فاسألهم عن المغش الطالع من التنور اليوم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%BA%D8%B4%20%D8%B5%D8%A8%D9%8A%D8%A7",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 11 صباحًا إلى 11 ليلًا تقريبًا، والجمعة من 12:30 ظهرًا، حسب صفحة محدّثة في أكتوبر 2026"
+  },
+  {
+   "id": "c-asl-areeka-sabya",
+   "name": "مطعم أصل العريكة",
+   "area": "طريق الملك فهد، صبيا",
+   "about": "الأول بين مطاعم صبيا في تقييم الزوار، وعليه أكثر من 2,300 رأي. العريكة تجيك بالحليب والسمن، ومعها إدام أو مطبق إذا كنت جوعان.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A3%D8%B5%D9%84%20%D8%A7%D9%84%D8%B9%D8%B1%D9%8A%D9%83%D8%A9%20%D9%81%D8%B1%D8%B9%20%D8%B5%D8%A8%D9%8A%D8%A7",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 5:30 صباحًا إلى 1 ليلًا، والجمعة من 1 ظهرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-mahnth",
+   "name": "محنذ صبيا (Mahnth)",
+   "area": "شارع الأمير ناصر بن عبدالعزيز، صبيا",
+   "about": "أكل شعبي من الفجر إلى ما بعد نص الليل. زواره يذكرون اللحم مع الرز والمرق، ومعه شوربة ومحمرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Mahnth%20Sabya",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 5:30 صباحًا إلى 1 ليلًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-village-garden",
+   "name": "مطعم حديقة القرية (Village Garden)",
+   "area": "الشارع العام، صبيا",
+   "about": "هنا تلقى أطباق يصعب تلقاها برا جازان، مثل الحيسية الخمير والبامية المكشن. روح مع ناس وشاركوا الصحون.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Village%20Garden%20Restaurant%20Sabya",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 8 صباحًا إلى 1 ليلًا، والجمعة من 1 ظهرًا إلى 2 ليلًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-mukhmal",
+   "name": "مقهى مُخمل",
+   "area": "طريق الملك عبدالعزيز، بيش",
+   "about": "استراحة قهوة على طريق بيش لمن جاي من الشمال. اطلب V60 مع الفرنش توست، وانتبه إنه يقفل من الظهر إلى العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%85%D8%AE%D9%85%D9%84%20%D8%A8%D9%8A%D8%B4",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 6 صباحًا إلى 12 ظهرًا ثم من 4 عصرًا إلى 1 ليلًا، والجمعة من 4 عصرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-beans-sabya",
+   "name": "بنز القهوة (BeansO)",
+   "area": "طريق الملك عبدالعزيز، صبيا",
+   "about": "درجته في قوقل 4.8، من أعلى مقاهي صبيا. جلسة دافية تختم فيها الغداء، ومطعم حديقة القرية على خطوات منه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=BeansO%20%D8%A8%D9%86%D8%B2%20%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9%20%D8%B5%D8%A8%D9%8A%D8%A7",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 9 صباحًا إلى 2 ليلًا، والجمعة والسبت من 4 عصرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-yorg-damad",
+   "name": "محمصة يورق",
+   "area": "طريق الملك عبدالعزيز، ضمد",
+   "about": "في ضمد محمصة درجتها 4.9 في قوقل، ومفتوحة من 6 الصبح إلى 4 الفجر. زوارها يوصون بالمحصول الإثيوبي، وشكل المحل نفسه عليه مدح.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D8%B5%D8%A9%20%D9%8A%D9%88%D8%B1%D9%82%20%D8%B6%D9%85%D8%AF",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 6 صباحًا إلى 4 فجرًا، والجمعة من 1 ظهرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "f-sabya-tuesday",
+   "name": "سوق الثلاثاء في صبيا",
+   "area": "صبيا",
+   "about": "أشهر أسواق جازان الأسبوعية. السمك بجنب الفل والبهارات والنباتات العطرية، والمرحلة الأولى من تطويره وحدها فيها 182 محلًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%B5%D8%A8%D9%8A%D8%A7",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "كل ثلاثاء"
+  },
+  {
+   "id": "f-abu-arish-weekly",
+   "name": "سوق أبو عريش الأسبوعي",
+   "area": "الحزام الشرقي على طريق الملك عبدالله، أبو عريش",
+   "about": "سوق الأربعاء المعروف نقلته البلدية في أكتوبر 2026 لموقع مؤقت جنب المتنزه الشرقي، لين يجهز السوق النهائي بجواره. فلا تتبع الخرائط القديمة. عينك على الفخار والحرف الشعبية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%A3%D8%A8%D9%88%20%D8%B9%D8%B1%D9%8A%D8%B4%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يومه المعروف الأربعاء، والسوق المؤقت افتُتح يوم ثلاثاء 13 أكتوبر 2026. اسأل عن اليوم قبل ما تروح"
+  },
+  {
+   "id": "f-baish-saturday",
+   "name": "سوق السبت في بيش",
+   "area": "بيش",
+   "about": "سوق مزارعين ومربي ماشية قبل كل شيء. تلقى الحبوب بأنواعها بجنب الفخار والأغنام.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%B3%D8%A8%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D8%A8%D9%8A%D8%B4",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "كل سبت"
+  },
+  {
+   "id": "f-alful-farm",
+   "name": "مزرعة الفل الريفية",
+   "area": "محافظة ضمد",
+   "about": "تقطف بيدك وتشتري من المزرعة مباشرة، وتاكل أطباق مطبوخة من محصولها. تتبع جمعية تعاونية للسياحة الريفية، وعرضت في مهرجان المانجو أطباق وعصيرات من المانجو.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D9%81%D9%84%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%D9%8A%D8%A9%20%D8%B6%D9%85%D8%AF",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "مزارع ضمد الريفية تستقبل الزوار عادة من الخميس إلى السبت، حسب صحيفة الوطن في نوفمبر 2024. تواصل معهم قبل ما تروح"
+  },
+  {
+   "id": "f-harub-sunday",
+   "name": "سوق الأحد في هروب",
+   "area": "هروب",
+   "about": "بضاعته من الجبل نفسه. اطلب العسل والحبوب المحلية، وخذ معك من النباتات العطرية اللي ينزلونها من الجبال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%A3%D8%AD%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%20%D9%87%D8%B1%D9%88%D8%A8%20%D8%AC%D8%A7%D8%B2%D8%A7%D9%86",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "كل أحد"
+  },
+  {
+   "id": "f-honey-expo",
+   "name": "معرض عسل جازان",
+   "area": "ساحة المركز الحضاري، العيدابي",
+   "about": "60 نحالًا من محافظات المنطقة في مكان واحد، وتذوق قبل ما تشتري. اسأل كل نحال من أي شجر جاب عسله، وقارن السدر بالسمر والقتاد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%AF%D8%A7%D8%A8%D9%8A",
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "موسمي. نسخة 2026 افتُتحت آخر يناير واستمرت 10 أيام، ولم نجد موعد 2027"
+  },
+  {
+   "id": "c-jod-aljanoub",
+   "name": "مطابخ ومندي جود الجنوب",
+   "area": "الشارع العام، صامطة",
+   "about": "لحم ودجاج مندي على مقاس العزايم، من الفجر إلى 2 الليل. الأحسن تاكل عندهم، لأن زبونًا اشتكى من نقص في طلبات التوصيل.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 5 صباحًا إلى 2 ليلًا، والخميس والجمعة إلى 3، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-aljabali",
+   "name": "مطعم الجبلي",
+   "area": "أحد المسارحة",
+   "about": "من أكثر مطاعم أحد المسارحة زبائن، بأكثر من ألفي رأي. مندي ولحم ودجاج مشوي من الفطور إلى 2 الليل، والفاتورة غالبًا بين 20 و40 ريالًا للشخص.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 6 صباحًا إلى 2 ليلًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "c-thulh",
+   "name": "مقهى ثُله",
+   "area": "صامطة",
+   "about": "قهوة صامطة اللي ما تقفل، 24 ساعة كل يوم. ينفعك لو جاي لسوق الاثنين، لأن السوق يبدأ من ليلة الأحد.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "24 ساعة، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "f-ahad-sunday",
+   "name": "سوق الأحد في أحد المسارحة",
+   "area": "وسط أحد المسارحة",
+   "about": "يبدأ من الفجر كل أحد، وفيه سوق للطيور وأكبر سوق مواشٍ في ناحيته. دوّر على المغش والبرمة الحجرية، وهي القدور اللي ينطبخ فيها أكل جازان.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "كل أحد من الفجر"
+  },
+  {
+   "id": "f-samtah-monday",
+   "name": "سوق الاثنين في صامطة",
+   "area": "شمال صامطة",
+   "about": "السوق يبدأ من مساء الأحد ويخلص ظهر الاثنين، فتعال بدري. عمره أكثر من ثلاثة قرون، وفيه فناجين الطين الزبيرية والقدور الحجرية.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من مساء الأحد إلى ظهر الاثنين، حسب صحيفة الوطن في أكتوبر 2025"
+  },
+  {
+   "id": "f-samtah-baladah",
+   "name": "سوق البلدة في صامطة",
+   "area": "صامطة",
+   "about": "سوق بروح تراثية دخلته الكافيهات، فصار فيه جلسات داخلية وخارجية للعوائل والشباب. الليالي اللي حول العيد هي ذروته.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "f-fayfa-coffee-walk",
+   "name": "ممشى البن الخولاني",
+   "area": "بين مزارع البن، محافظة فيفا",
+   "about": "مزارع من فيفا فتح طريقًا بين شجر البن في مزرعته، بإضاءة وجلسات ومواقف عند البداية. تمشي والسحاب تحتك، وتشتري بنك من أهل الجبل.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "مفتوح طوال اليوم والدخول مجاني، حسب صحيفة الوطن في مايو 2026"
+  },
+  {
+   "id": "f-nafiah-souq",
+   "name": "سوق النفيعة",
+   "area": "النفيعة، أعالي فيفا",
+   "about": "أول سوق في القطاع الجبلي، وعمره نحو ثلاثة قرون. ممرات مرصوفة ودكاكين من حجر الجبل حول شجرة تالقة يقدّرون عمرها بأكثر من 700 سنة.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "الدكاكين القديمة تحت التأهيل حسب صحيفة الوطن في ديسمبر 2025، ولم نجد يومًا أسبوعيًا مؤكدًا"
+  },
+  {
+   "id": "f-turfa-farm",
+   "name": "مزرعة طرفة للبن",
+   "area": "جبال فيفا",
+   "about": "محطة في جولة يوم كامل على منصة روح السعودية: تمر على المدرجات، وتشوف متحفًا صغيرًا لأدوات التحميص، وتسوي قهوتك بيدك. الغداء في المزرعة نفسها.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "بحجز مسبق، والجولة تبدأ من 759 ريالًا على المنصة وقت القراءة في 30 ديسمبر 2026"
+  },
+  {
+   "id": "f-wadi-alain-farm",
+   "name": "مزارع وادي العين للبن",
+   "area": "محافظة الدائر",
+   "about": "مزرعة على ارتفاع نحو 1,800 متر فيها قرابة 5,000 شجرة بن تشرب من المطر، وتوصلها على جسر معلّق فوق الوادي. بيت المزرعة صار نزلًا بثماني غرف وجناح للعائلة.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "رتّب الزيارة مع أهل المزرعة قبل ما تطلع"
+  },
+  {
+   "id": "f-jarat-alqamar",
+   "name": "مقهى جارة القمر",
+   "area": "طريق الملك عبدالله، فيفا",
+   "about": "أكثر مقاهي فيفا زبائن، وعليه 785 رأيًا. كرك ولاتيه مع كريب وخبز الجبن، ويفتح من 6 الصبح فتلحق الضباب قبل ما ينقشع.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 6 صباحًا إلى 2 ليلًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "f-rif-wa-kayf",
+   "name": "مطعم ومقهى ريف وكيف",
+   "area": "محافظة فيفا",
+   "about": "أكل ومقهى في مكان واحد، والفطور بين 20 و40 ريالًا للشخص. آخر الزوار أعطوا الجلسة والخدمة درجة كاملة، والأكل آراؤهم فيه أقل.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 7 صباحًا إلى 10 ليلًا، والجمعة من 1 ظهرًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "f-rif-fayfa",
+   "name": "مطعم ريف فيفا",
+   "area": "طريق الملك عبدالله، فيفا",
+   "about": "لو طلعت الجبل بدري وما أفطرت، هذا فاتح من 5:30 الصبح. سعره خفيف، أقل من 20 ريالًا للشخص، وهو بسيط وعلى الطريق.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "من 5:30 صباحًا إلى 10:30 ليلًا، والجمعة إلى 10، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "f-jawharat-aljabal",
+   "name": "مطعم جوهرة الجبل",
+   "area": "طريق الملك عبدالله، فيفا",
+   "about": "وجبة كاملة وسط الجبل: كباب ولحم مع الرز. الثالث بين مطاعم فيفا في التقييم، ويخدمك من الفطور إلى العشاء.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 5:30 صباحًا إلى 10 ليلًا، حسب صفحة محدّثة في نوفمبر 2026"
+  },
+  {
+   "id": "f-aridah-thursday",
+   "name": "سوق العارضة الشعبي",
+   "area": "محافظة العارضة",
+   "about": "يوم المحافظة هو الخميس. دوّر على العسل والبن والسمن، وبعدها على السلال والفخار اللي يبيعها صاحبها بيده.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "كل خميس، حسب صحيفة عاجل في أغسطس 2026. العارضة محافظة حدودية، فخلك في المدينة وعلى الطرق العامة"
+  },
+  {
+   "id": "f-lamasat-aridah",
+   "name": "مطعم لمسات الضيافة للأكلات الشعبية",
+   "area": "شارع الأمير محمد بن ناصر، العارضة",
+   "about": "يفتح من 5 الفجر، فيمشي معك قبل طلعة الجبل أو بعد سوق الخميس. أكله شعبي، وواحد من زواره قال إنه من أحسن مطاعم العارضة، وغيره ما أعجبه.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 5 صباحًا إلى 1 ليلًا، حسب صفحة محدّثة في أكتوبر 2026. العارضة محافظة حدودية، فخلك داخل المدينة"
+  },
+  {
+   "id": "f-haramain-fayfa",
+   "name": "مطعم الحرمين",
+   "area": "شارع الملك عبدالعزيز، غرب فيفا",
+   "about": "مندي بالرز غرب فيفا بعيد عن مقاهي الجبل، وعليه أكثر من 600 رأي. كل قبل الطلعة، وبعض الزوار دفعوا أقل من 20 ريالًا على الغداء.",
+   "map": null,
+   "page": "https://jazan.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 5 صباحًا إلى 12 ليلًا، حسب صفحة محدّثة في أكتوبر 2026"
+  }
+ ]
+}
