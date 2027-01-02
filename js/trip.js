@@ -1,5 +1,5 @@
 /* رحلتك: picks from CITY.places (js/data.js). Everything runs in the page; the plan is kept in the address after #trip.
-   Jazan: a day stays on one side, and places by the border are never planned */
+   Jazan: a day stays on one side, and places with no confirmed entry are never planned */
 (function(){
 'use strict';
 var C=window.CITY,d=document,pk=d.getElementById('picker');if(!C||!pk)return;
