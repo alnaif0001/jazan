@@ -1,6 +1,6 @@
 # أشياء لا تعرفها عن جازان
 
-> دليل مستقل عن جازان في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان، ومعها تنبيهات السفر بتاريخها.
+> دليل مستقل عن جازان في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
 
 - الإعداد: نايف الدريويش (Naif Alduraywish)
 - اللغة: العربية
@@ -40,7 +40,7 @@
 - [الرئيسية](https://jazan.naifalduraywish.com/): البداية والخريطة والمواسم
 - [أسئلة عن جازان](https://jazan.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
 - [معالم جازان](https://jazan.naifalduraywish.com/landmarks.html): 32 معلمًا وحال كل واحد
-- [قبل ما تجي](https://jazan.naifalduraywish.com/before.html): تنبيه السفر الحالي وتاريخه
+- [قبل ما تجي](https://jazan.naifalduraywish.com/before.html): العبّارة والمطار والطريق
 - [وين تاكل وتتقهوى](https://jazan.naifalduraywish.com/eat.html): 56 مكانًا للأكل والقهوة
 - [السفرة](https://jazan.naifalduraywish.com/food.html): 18 صنفًا ومتى تؤكل
 - [الأرض والأثر](https://jazan.naifalduraywish.com/history.html): الملح والبراكين والنقوش
@@ -49,7 +49,7 @@
 - [جازان بالأرقام](https://jazan.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
 - [الصنعة والعادات](https://jazan.naifalduraywish.com/people.html): الفل والعشة والعزاوي
 - [وش تاخذ معك](https://jazan.naifalduraywish.com/products.html): 20 منتجًا ووين تلقاها
-- [المسارات](https://jazan.naifalduraywish.com/routes.html): خمس جولات، واحدة منها مؤجلة
+- [المسارات](https://jazan.naifalduraywish.com/routes.html): خمس جولات بترتيبها
 - [أشياء لا تعرفها](https://jazan.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
 - [المجتمع](https://jazan.naifalduraywish.com/society.html): اللؤلؤ والبن والشعر
 - [الحكاية](https://jazan.naifalduraywish.com/story.html): 25 محطة وصور قديمة
